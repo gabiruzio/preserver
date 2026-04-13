@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"json_save",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"json_save",
+  "parent":{
+    "name":"Preserver",
+    "path":"folders/Preserver.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"PreserverPool",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"PreserverPool",
+  "parent":{
+    "name":"Preserver",
+    "path":"folders/Preserver.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
